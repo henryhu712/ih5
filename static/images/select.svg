@@ -1,0 +1,17 @@
+<svg id="已选中" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 46 46">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4489f1;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="组_4096" data-name="组 4096">
+    <circle id="椭圆_594" data-name="椭圆 594" class="cls-1" cx="23" cy="23" r="23"/>
+  </g>
+  <path id="勾选" class="cls-2" d="M35.5,199.962a1.371,1.371,0,0,0-1.937,1.937l9.137,9.137a1.371,1.371,0,0,0,1.937,0L60.173,195.5a1.371,1.371,0,0,0-1.937-1.937L43.671,208.129,35.5,199.96Z" transform="translate(-24.197 -179.198)"/>
+</svg>

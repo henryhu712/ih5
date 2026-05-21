@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="74" height="74" viewBox="0 0 74 74">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: #69e6df;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#a097f8"/>
+      <stop offset="1" stop-color="#6259c4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#79eae4"/>
+      <stop offset="1" stop-color="#1cd2c8"/>
+    </linearGradient>
+  </defs>
+  <g id="组_4091" data-name="组 4091" transform="translate(-514 -775)">
+    <rect id="矩形_2371" data-name="矩形 2371" class="cls-1" width="74" height="74" transform="translate(514 775)"/>
+    <g id="组_4090" data-name="组 4090" transform="translate(-3.004 3)">
+      <path id="路径_3240" data-name="路径 3240" class="cls-2" d="M566.714,607.85c-1.629-1.265-2.8-1.6-3.105-3.824l-2.128-2.127A11.274,11.274,0,0,0,566.714,607.85Zm-5.323-13.591a4.272,4.272,0,0,1,3.149-.571c1.245-3.605,3.923-5.586,9.491-5.586a7.776,7.776,0,0,0,2.469-.4,11.209,11.209,0,0,0-15.109,6.56Z" transform="translate(-3.852 227.412)"/>
+      <path id="路径_3241" data-name="路径 3241" class="cls-3" d="M315.852,151.8l-2.127-2.127a11.274,11.274,0,0,0,5.233,5.951m9.786-20.15a11.209,11.209,0,0,0-15.109,6.56,4.272,4.272,0,0,1,3.149-.571M298.4,107.42h18.56a4.027,4.027,0,0,0,0-8.054H298.4a4.027,4.027,0,1,0,0,8.054Z" transform="translate(243.902 679.634)"/>
+      <path id="路径_3242" data-name="路径 3242" class="cls-3" d="M167.549,185.456a16.411,16.411,0,0,1,19.6-2.767V156.811a2.1,2.1,0,0,0-2.1-2.1h-7.074v.035a6.128,6.128,0,0,1-6.128,6.128H153.36a6.128,6.128,0,0,1-6.128-6.128v-.035h-7.074a2.1,2.1,0,0,0-2.1,2.1v49.446a2.1,2.1,0,0,0,2.1,2.1H167.2a16.4,16.4,0,0,1,.345-22.9ZM149.4,167.6h25.773v4.2H149.4Zm0,9.735h16.109v4.2H149.4v-4.2Z" transform="translate(388.945 628.283)"/>
+      <path id="路径_3243" data-name="路径 3243" class="cls-4" d="M530.143,550.336a13.836,13.836,0,1,0,13.836,13.836A13.877,13.877,0,0,0,530.143,550.336Zm9.512,10.55-10.55,10.55a1.869,1.869,0,0,1-1.211.519,1.571,1.571,0,0,1-1.211-.519l-6.053-6.053a1.712,1.712,0,0,1,2.421-2.421l4.843,4.843,9.34-9.34a1.672,1.672,0,0,1,2.421,0,1.57,1.57,0,0,1,.519,1.211A1.869,1.869,0,0,1,539.656,560.886Z" transform="translate(37.98 261.195)"/>
+    </g>
+  </g>
+</svg>

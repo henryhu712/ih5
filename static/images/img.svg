@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="750" height="435" viewBox="0 0 750 435">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        clip-path: url(#clip-path);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        opacity: 0.14;
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-5 {
+        fill: #3e45e9;
+      }
+
+      .cls-5, .cls-6 {
+        opacity: 0.4;
+      }
+
+      .cls-6 {
+        fill: #8064c0;
+      }
+    </style>
+    <clipPath id="clip-path">
+      <rect id="矩形_2368" data-name="矩形 2368" class="cls-1" width="750" height="435"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" y1="-0.104" x2="1.443" y2="1.402" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#595ce9"/>
+      <stop offset="0.892" stop-color="#1ed8f2"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#4489f1"/>
+      <stop offset="0.602" stop-color="#227aff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g id="首页-背景" class="cls-2">
+    <g id="组_4085" data-name="组 4085">
+      <path id="路径_3267" data-name="路径 3267" class="cls-3" d="M-19072.439-1821.04s324.988-212.946,778.865,0,0-440.867,0-440.867h-762.27Z" transform="translate(19050.85 2252.323)"/>
+      <ellipse id="椭圆_619" data-name="椭圆 619" class="cls-4" cx="207" cy="244.5" rx="207" ry="244.5" transform="translate(-186 -282)"/>
+      <circle id="椭圆_603" data-name="椭圆 603" class="cls-5" cx="167.5" cy="167.5" r="167.5" transform="translate(533 -114)"/>
+      <circle id="椭圆_604" data-name="椭圆 604" class="cls-6" cx="167.5" cy="167.5" r="167.5" transform="translate(309 23)"/>
+    </g>
+  </g>
+</svg>

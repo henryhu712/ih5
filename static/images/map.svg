@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="79" viewBox="0 0 80 79">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dbe9ff;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#88b7ff"/>
+      <stop offset="1" stop-color="#3180f7"/>
+    </linearGradient>
+  </defs>
+  <g id="地址信息" transform="translate(-62 -370)">
+    <ellipse id="椭圆_608" data-name="椭圆 608" class="cls-1" cx="40" cy="39.5" rx="40" ry="39.5" transform="translate(62 370)"/>
+    <path id="地址_1_" data-name="地址 (1)" class="cls-2" d="M208.581,140.2c-3.333,0-16.581-15.013-16.581-26.6S199.43,97,208.6,97s16.6,5,16.6,16.6S211.914,140.2,208.581,140.2Zm.014-18.67a8.3,8.3,0,1,0-8.3-8.3A8.3,8.3,0,0,0,208.6,121.53Z" transform="translate(-106.92 290.257)"/>
+  </g>
+</svg>

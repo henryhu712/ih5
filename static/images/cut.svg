@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 92 92">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #4489f1;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #4489f1;
+      }
+    </style>
+  </defs>
+  <g id="上一题-图标" transform="translate(-29 -1503)">
+    <circle id="椭圆_293" data-name="椭圆 293" class="cls-1" cx="45" cy="45" r="45" transform="translate(30 1504)"/>
+    <path id="左边" class="cls-2" d="M332.126,226.01l-13.65-12.6,13.65-12.6a1.735,1.735,0,0,0-2.353-2.549l-15.031,13.874a1.734,1.734,0,0,0,0,2.549l15.031,13.874a1.735,1.735,0,0,0,2.353-2.549" transform="translate(-248.184 1335.199)"/>
+  </g>
+</svg>

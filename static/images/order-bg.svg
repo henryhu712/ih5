@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="750" height="378" viewBox="0 0 750 378">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        clip-path: url(#clip-path);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        opacity: 0.14;
+        fill: url(#linear-gradient-2);
+      }
+    </style>
+    <clipPath id="clip-path">
+      <rect id="矩形_2364" data-name="矩形 2364" class="cls-1" width="750" height="378"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#4489f1"/>
+      <stop offset="0.602" stop-color="#227aff"/>
+      <stop offset="1" stop-color="#f4f7fa"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#4489f1"/>
+      <stop offset="0.602" stop-color="#227aff"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g id="订单-背景" class="cls-2">
+    <rect id="矩形_3" data-name="矩形 3" class="cls-3" width="750" height="358"/>
+    <ellipse id="椭圆_619" data-name="椭圆 619" class="cls-4" cx="207" cy="244.5" rx="207" ry="244.5" transform="translate(526 -282)"/>
+  </g>
+</svg>

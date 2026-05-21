@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="104" height="104" viewBox="0 0 104 104">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #d4faf8;
+      }
+
+      .cls-2 {
+        fill: #68d687;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#79eae4"/>
+      <stop offset="1" stop-color="#1cd2c8"/>
+    </linearGradient>
+  </defs>
+  <g id="地址管理" transform="translate(-422 -318)">
+    <circle id="椭圆_607" data-name="椭圆 607" class="cls-1" cx="52" cy="52" r="52" transform="translate(422 318)"/>
+    <path id="路径_3251" data-name="路径 3251" class="cls-2" d="M488.163,384.288a3.826,3.826,0,1,0,3.826-3.8,3.812,3.812,0,0,0-3.826,3.8Zm0,0" transform="translate(-15.371 -18.064)"/>
+    <path id="路径_3252" data-name="路径 3252" class="cls-3" d="M72.726,79.124a5.081,5.081,0,0,0-5.107,5.062v3.8H64.346a1.932,1.932,0,1,0,0,3.865h3.273v3.731H64.346a1.932,1.932,0,1,0,0,3.865h3.273v3.732H64.346a1.932,1.932,0,1,0,0,3.865h3.273v11.331a5.08,5.08,0,0,0,5.107,5.062h30.6a5.082,5.082,0,0,0,5.107-5.062V84.186a5.08,5.08,0,0,0-5.107-5.062Zm15.3,33.151c-1.585,0-7.652-7.894-7.652-13.927s3.957-8.061,7.652-8.061,7.652,1.907,7.652,8.061-6.067,13.927-7.652,13.927Zm0,0" transform="translate(388.592 267.876)"/>
+  </g>
+</svg>
